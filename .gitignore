@@ -1,1 +1,6 @@
 paper/
+backup/
+videos_gen/
+./exp2.py
+generation/
+result/
